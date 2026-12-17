@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="es" id="top">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Instituto Santiago Mariño</title>
+<meta name="description" content="Instituto Santiago Mariño: excelencia académica, formación en valores y acompañamiento personalizado. Conoce nuestra oferta académica e inscríbete por WhatsApp.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/x-icon" href="/src/assets/img/Santiago_mariño_logo.png">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="js/tailwind.config.js"></script>
+
+<link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="font-sans antialiased">
+<a href="#main" class="skip-link">Saltar al contenido principal</a>
+<p id="wa-note" class="sr-only">Se abre WhatsApp en una pestaña nueva.</p>
+
+<!-- ============ ENCABEZADO ============ -->
+<header id="site-header" class="sticky z-50 backdrop-blur-md shadow-sm" style="top: env(safe-area-inset-top, 0px);">
+  <nav aria-label="Navegación principal" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-[4.25rem] md:h-[5.5rem] flex items-center justify-between gap-4 md:gap-6">
+    <a href="#inicio" class="brand flex items-center gap-3 shrink-0" aria-label="Instituto Santiago Mariño, ir al inicio">
+      
+      <!-- LOGO DE LA INSTITUCIÓN -->
+      <img 
+        src="/src/assets/img/Santiago_mariño_logo.png" 
+        alt="Logo Instituto Santiago Mariño" 
+        class="header-logo"
+      />
+
+      <span class="flex flex-col justify-center">
+        <span class="brand-name">Instituto Santiago Mariño</span>
+        <span class="brand-motto">Excelencia · Valores · Calidad</span>
+      </span>
+    </a>
+    <ul class="hidden md:flex items-center gap-1 ml-auto" role="list">
+      <li><a class="nav-link" href="#inicio">Inicio</a></li>
+      <li><a class="nav-link" href="#nosotros">Nosotros</a></li>
+      <li><a class="nav-link" href="#oferta">Oferta Académica</a></li>
+      <li><a class="nav-link" href="#instalaciones">Instalaciones</a></li>
+      <li><a class="nav-link" href="#admisiones">Admisiones</a></li>
+      <li><a class="nav-link" href="#contacto">Contacto</a></li>
+    </ul>
+
+    <div class="flex items-center gap-3 shrink-0">
+      <a href="#contacto" class="nav-cta hidden md:inline-flex">Solicitar Información <i data-icon="arrow" data-class="w-4 h-4"></i></a>
+      <button id="menu-btn" type="button" class="menu-toggle md:hidden" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú">
+        <span id="menu-ic-open"><i data-icon="menu" data-class="w-6 h-6"></i></span>
+        <span id="menu-ic-close" class="hidden"><i data-icon="close" data-class="w-6 h-6"></i></span>
+      </button>
+    </div>
+  </nav>
+
+  <div id="mobile-menu" hidden class="md:hidden border-t border-line bg-surface">
+    <ul class="max-w-7xl mx-auto px-4 sm:px-6 py-3 space-y-0.5" role="list">
+      <li><a class="nav-link" href="#inicio">Inicio</a></li>
+      <li><a class="nav-link" href="#nosotros">Nosotros</a></li>
+      <li><a class="nav-link" href="#oferta">Oferta Académica</a></li>
+      <li><a class="nav-link" href="#instalaciones">Instalaciones</a></li>
+      <li><a class="nav-link" href="#admisiones">Admisiones</a></li>
+      <li><a class="nav-link" href="#contacto">Contacto</a></li>
+      <li class="pt-3 pb-1"><a href="#contacto" class="nav-cta w-full justify-center">Solicitar Información <i data-icon="arrow" data-class="w-4 h-4"></i></a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ INICIO / HERO ============ -->
+<section id="inicio" class="relative overflow-hidden bg-navy text-white" aria-labelledby="hero-title">
+  <div class="hero-bg absolute inset-0" aria-hidden="true"></div>
+  <div class="hero-watermark absolute inset-0" aria-hidden="true"></div>
+  <div class="hero-grid absolute inset-0" aria-hidden="true"></div>
+
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-40 sm:pt-20 lg:pt-24 lg:pb-48 grid lg:grid-cols-12 gap-12 items-center">
+    <div class="lg:col-span-7 hero-in">
+      <p class="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-sm text-slate-100">
+        <span class="w-2 h-2 rounded-full bg-wa" aria-hidden="true"></span> Inscripciones abiertas para el próximo año escolar
+      </p>
+      <h1 id="hero-title" class="mt-6 text-[2.4rem] sm:text-5xl lg:text-[3.9rem] font-semibold leading-[1.07] text-white">
+        Capacitación integral para el crecimiento profesional y humano
+      </h1>
+      <p class="mt-6 max-w-xl text-lg text-slate-200">
+        Combinamos una exigente formación académica con el acompañamiento cercano de nuestros docentes, para que cada estudiante descubra su vocación y llegue preparado a la universidad y a la vida.
+      </p>
+      <div class="mt-9 flex flex-col sm:flex-row gap-3">
+        <a data-wa data-msg="Hola, deseo información sobre el proceso de inscripción" href="#contacto" class="btn btn-wa text-base"><i data-icon="wa" data-class="w-6 h-6"></i> Solicitar Información por WhatsApp</a>
+        <a href="#oferta" class="btn btn-ghost text-base">Conocer Programas Educativos</a>
+      </div>
+    </div>
+    <div class="lg:col-span-5 flex justify-center items-center hero-logo-wrapper">
+      <!-- Halo de luz fluorescente detrás del logo -->
+      <div class="logo-glow"></div>
+      
+      <!-- Imagen del logo ISM con animación de giro 360° -->
+      <img 
+        src="/src/assets/img/Santiago_mariño_logo.png" 
+        alt="Logo ISM" 
+        class="logo-360"
+      />
+    </div>
+</section>
+
+<!-- ESTADÍSTICAS -->
+<section aria-label="El liceo en cifras" class="relative z-10 -mt-24 sm:-mt-28">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <ul class="grid sm:grid-cols-3 gap-4 sm:gap-5" role="list">
+      <li class="card p-6 sm:p-7 flex items-center gap-5">
+        <span class="grid place-items-center w-14 h-14 rounded-2xl bg-soft text-head shrink-0"><i data-icon="calendar" data-class="w-7 h-7"></i></span>
+        <div>
+          <p class="font-display text-4xl font-semibold text-head leading-none"><span data-count="30" data-prefix="+">+30</span></p>
+          <p class="mt-1.5 text-mute">años de trayectoria</p>
+        </div>
+      </li>
+      <li class="card p-6 sm:p-7 flex items-center gap-5">
+        <span class="grid place-items-center w-14 h-14 rounded-2xl bg-soft text-head shrink-0"><i data-icon="cap" data-class="w-7 h-7"></i></span>
+        <div>
+          <p class="font-display text-4xl font-semibold text-head leading-none"><span data-count="100" data-suffix="%">100%</span></p>
+          <p class="mt-1.5 text-mute">preparados para la universidad</p>
+        </div>
+      </li>
+      <li class="card p-6 sm:p-7 flex items-center gap-5">
+        <span class="grid place-items-center w-14 h-14 rounded-2xl bg-soft text-head shrink-0"><i data-icon="heart" data-class="w-7 h-7"></i></span>
+        <div>
+          <p class="font-display text-2xl font-semibold text-head leading-tight">Atención personalizada</p>
+          <p class="mt-1.5 text-mute">a cada estudiante</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ NOSOTROS ============ -->
+<section id="nosotros" class="py-20 sm:py-28" aria-labelledby="nos-title">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-2 gap-10 lg:gap-20 items-start">
+      <div>
+        <h2 id="nos-title" class="text-3xl sm:text-4xl lg:text-5xl font-semibold text-head leading-tight">Un instituto donde tu esfuerzo y tus sueños no tienen límite de edad.</h2>
+        <p class="mt-6 text-lg text-mute max-w-prose">La experiencia y el compromiso se transforman en nuevas oportunidades. Llevamos el nombre de uno de los próceres de nuestra nación y asumimos su ejemplo: impulsar a ciudadanos responsables, capaces y comprometidos con el desarrollo de su comunidad. Aquí cada estudiante recibe un acompañamiento cercano y personalizado para alcanzar sus metas.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 gap-6">
+        <div class="border-l-4 border-gold pl-5">
+          <h3 class="text-xl font-semibold">Misión</h3>
+          <p class="mt-1 text-mute">Educar con rigor, flexibilidad y formación en valores, capacitando a nuestros estudiantes para que fortalezcan su perfil profesional y sirvan con excelencia a su familia y a su país.</p>
+        </div>
+        <div class="border-l-4 border-royal pl-5">
+          <h3 class="text-xl font-semibold">Visión</h3>
+          <p class="mt-1 text-mute">Ser la institución de educación para adultos referente en la región, reconocida por brindar herramientas reales de superación y preparar a los profesionales y líderes de hoy.</p>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="mt-16 text-2xl sm:text-3xl font-semibold">¿Por qué elegirnos?</h3>
+    <p class="mt-2 text-mute">Toca cada tarjeta para conocer más.</p>
+    <div id="identity-grid" class="mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-5 items-start"></div>
+  </div>
+</section>
+
+<!-- ============ OFERTA ACADÉMICA ============ -->
+<section id="oferta" class="py-20 sm:py-28 bg-surface border-y border-line" aria-labelledby="oferta-title">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-2xl">
+      <h2 id="oferta-title" class="text-3xl sm:text-4xl lg:text-5xl font-semibold text-head">Oferta académica adaptada a tu ritmo</h2>
+      <p class="mt-5 text-lg text-mute">Diseñado para personas trabajadoras y adultos que desean obtener su título de Bachiller de forma acelerada, flexible y con validez oficial. Consulta la disponibilidad de horarios y períodos de inscripción con nuestro equipo.</p>
+    </div>
+    <div id="program-grid" class="mt-12 grid md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </div>
+</section>
+
+<!-- ============ INSTALACIONES ============ -->
+<section id="instalaciones" class="py-20 sm:py-28" aria-labelledby="inst-title">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-2xl">
+      <h2 id="inst-title" class="text-3xl sm:text-4xl lg:text-5xl font-semibold text-head">Instalaciones y vida estudiantil</h2>
+      <p class="mt-5 text-lg text-mute">Espacios pensados para aprender, practicar deporte, crear y convivir todos los días.</p>
+    </div>
+    <div id="facility-grid" class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+    <div class="mt-12 card p-6 sm:p-8">
+      <h3 class="text-xl font-semibold"></h3>
+      <div class="ticker-banner">
+  <div class="ticker-track">
+    <!-- Bloque 1 -->
+    <div class="ticker-group">
+      <div class="ticker-item">
+        <span class="ticker-badge">⚡</span>
+        <span class="ticker-text">Permite aprobar un año escolar cada 5 meses</span>
+      </div>
+      <span class="ticker-dot">•</span>
+
+      <div class="ticker-item">
+        <span class="ticker-badge">⚡</span>
+        <span class="ticker-text">Permite aprobar un año escolar cada 5 meses</span>
+      </div>
+      <span class="ticker-dot">•</span>
+
+      <div class="ticker-item">
+        <span class="ticker-badge">⚡</span>
+        <span class="ticker-text">Permite aprobar un año escolar cada 5 meses</span>
+      </div>
+      <span class="ticker-dot">•</span>
+    </div>
+
+    <!-- Bloque 2 (Duplicado para lograr el bucle infinito sin saltos) -->
+    <div class="ticker-group" aria-hidden="true">
+      <div class="ticker-item">
+        <span class="ticker-badge">⚡</span>
+        <span class="ticker-text">Permite aprobar un año escolar cada 5 meses</span>
+      </div>
+      <span class="ticker-dot">•</span>
+
+      <div class="ticker-item">
+        <span class="ticker-badge">⚡</span>
+        <span class="ticker-text">Permite aprobar un año escolar cada 5 meses</span>
+      </div>
+      <span class="ticker-dot">•</span>
+
+      <div class="ticker-item">
+        <span class="ticker-badge">⚡</span>
+        <span class="ticker-text">Permite aprobar un año escolar cada 5 meses</span>
+      </div>
+      <span class="ticker-dot">•</span>
+    </div>
+  </div>
+</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ADMISIONES ============ -->
+<section id="admisiones" class="py-20 sm:py-28 bg-surface border-y border-line" aria-labelledby="adm-title">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-2xl">
+      <h2 id="adm-title" class="text-3xl sm:text-4xl lg:text-5xl font-semibold text-head">Inscríbete en 4 pasos</h2>
+      <p class="mt-5 text-lg text-mute">Elige un paso para ver qué necesitas. Te acompañamos por WhatsApp durante todo el proceso.</p>
+    </div>
+
+    <div class="relative mt-14">
+      <div class="road-line hidden lg:block" aria-hidden="true"><div id="road-fill"></div></div>
+      <div id="road-tabs" role="tablist" aria-label="Pasos del proceso de admisión" class="relative grid grid-cols-2 lg:grid-cols-4 gap-3 lg:gap-4"></div>
+    </div>
+    <div id="road-panel" role="tabpanel" tabindex="0" class="card mt-8 p-6 sm:p-10 !bg-page"></div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIOS ============ -->
+<section id="testimonios" class="py-20 sm:py-28" aria-labelledby="testi-title">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6">
+      <div class="max-w-2xl">
+        <h2 id="testi-title" class="text-3xl sm:text-4xl lg:text-5xl font-semibold text-head">Historias de superación y éxito</h2>
+        <p class="mt-5 text-lg text-mute">Estudiantes y egresados comparten cómo transformaron su vida laboral y personal al retomar sus estudios.</p>
+      </div>
+      <div class="flex gap-3" role="group" aria-label="Controles del carrusel de testimonios">
+        <button id="testi-prev" type="button" class="grid place-items-center w-12 h-12 rounded-full border border-line bg-surface hover:border-gold transition" aria-label="Testimonio anterior"><i data-icon="arrowL" data-class="w-5 h-5"></i></button>
+        <button id="testi-next" type="button" class="grid place-items-center w-12 h-12 rounded-full border border-line bg-surface hover:border-gold transition" aria-label="Testimonio siguiente"><i data-icon="arrow" data-class="w-5 h-5"></i></button>
+      </div>
+    </div>
+    <div id="testi-track" class="mt-10 flex gap-6 overflow-x-auto pb-4" role="region" aria-roledescription="carrusel" aria-label="Testimonios" tabindex="0"></div>
+  </div>
+</section>
+
+<!-- ============ CONTACTO ============ -->
+<section id="contacto" class="py-20 sm:py-28 bg-surface border-t border-line" aria-labelledby="contacto-title">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12">
+    <div class="lg:col-span-5">
+      <h2 id="contacto-title" class="text-3xl sm:text-4xl lg:text-5xl font-semibold text-head">Inicia tu Proceso de Inscripción</h2>
+      <p class="mt-5 text-lg text-mute">Completa el formulario y se abrirá WhatsApp con tu mensaje listo para enviar. Respondemos en horario de atención, de lunes a viernes.</p>
+      <ul class="mt-10 space-y-5" role="list">
+        <li class="flex gap-4"><span class="grid place-items-center w-11 h-11 rounded-xl bg-soft text-head shrink-0"><i data-icon="pin" data-class="w-5 h-5"></i></span><div><p class="font-semibold">Dirección</p><p class="text-mute">Av. Interindustrial Soco, Centro Comercial Ónix, La Victoria, estado Aragua.</p></div></li>
+        <li class="flex gap-4"><span class="grid place-items-center w-11 h-11 rounded-xl bg-soft text-head shrink-0"><i data-icon="clock" data-class="w-5 h-5"></i></span><div><p class="font-semibold">Horario de atención</p><p class="text-mute">Lunes a viernes, 7:00 a. m. – 4:00 p. m.</p></div></li>
+      </ul>
+    </div>
+
+    <div class="lg:col-span-7">
+      <form id="contact-form" class="card p-6 sm:p-10" novalidate aria-labelledby="form-title">
+        <h3 id="form-title" class="text-2xl font-semibold">Solicita información de inscripción</h3>
+        <p class="mt-1 text-sm text-mute">Los campos con * son obligatorios.</p>
+
+        <div class="mt-7 grid sm:grid-cols-2 gap-5">
+          <div>
+            <label for="nombre" class="block text-sm font-semibold mb-1.5">Nombre y apellido *</label>
+            <input id="nombre" name="nombre" type="text" autocomplete="name" class="field" placeholder="Nombre y apellido" aria-describedby="err-nombre" required>
+            <p id="err-nombre" class="err" aria-live="polite"></p>
+          </div>
+          <div>
+            <label for="telefono" class="block text-sm font-semibold mb-1.5">Teléfono *</label>
+            <input id="telefono" name="telefono" type="tel" autocomplete="tel" inputmode="tel" class="field" placeholder="Teléfono" aria-describedby="err-telefono" required>
+            <p id="err-telefono" class="err" aria-live="polite"></p>
+          </div>
+        </div>
+        <div>
+          <label for="grado" class="block text-sm font-semibold mb-1.5">Grado de interés *</label>
+          <select id="grado" name="grado" class="field" aria-describedby="err-grado" required>
+            <option value="">Selecciona un grado</option>
+            <option>1.er Semestre</option><option>2.º Semestre</option><option>3.er Semestre</option>
+            <option>4.º Semestre </option></option>
+            <option>5.º Semestre </option></option>
+          </select>
+          <p id="err-grado" class="err" aria-live="polite"></p>
+        </div>
+        <div>
+          <label for="mensaje" class="block text-sm font-semibold mb-1.5">Mensaje *</label>
+          <textarea id="mensaje" name="mensaje" rows="5" maxlength="400" class="field resize-y" placeholder="Cuéntanos qué te gustaría saber sobre la inscripción." aria-describedby="err-mensaje count-mensaje" required></textarea>
+          <div class="flex justify-between gap-4">
+            <p id="err-mensaje" class="err" aria-live="polite"></p>
+            <p id="count-mensaje" class="text-xs text-mute mt-1.5 shrink-0">0 / 400</p>
+          </div>
+        </div>
+
+        <button id="submit-btn" type="submit" class="btn btn-wa w-full sm:w-auto mt-3 text-base">
+          <i data-icon="wa" data-class="w-6 h-6"></i> Enviar a WhatsApp
+        </button>
+        <p class="mt-3 text-sm text-mute">Al enviar, se abrirá WhatsApp con tus datos ya escritos. Tú decides si lo envías.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ PIE DE PÁGINA ============ -->
+<footer class="bg-navy text-slate-300" aria-labelledby="footer-title">
+  <h2 id="footer-title" class="sr-only">Información del liceo</h2>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-10">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-12 gap-10">
+      <div class="lg:col-span-4">
+        <a href="#inicio" class="flex items-center gap-3" aria-label=" Instituto Santiago Mariño, volver al inicio">
+          <!-- LOGO DE LA INSTITUCIÓN -->
+      <img 
+        src="/src/assets/img/Santiago_mariño_logo.png" 
+        alt="Logo Instituto Santiago Mariño" 
+        class=" w-auto object-contain"
+        style="height: 90px;"
+      />
+          <span class="font-display text-xl font-semibold text-white">Instituto Santiago Mariño</span>
+        </a>
+        <p class="mt-5 max-w-sm text-slate-400">Formando a los líderes del mañana con excelencia académica, valores y un acompañamiento cercano a cada familia.</p>
+        <ul class="mt-6 flex gap-3" role="list" aria-label="Redes sociales">
+          <li><a data-noop href="#" aria-label="Facebook" class="grid place-items-center w-10 h-10 rounded-full bg-white/10 hover:bg-blue-600 hover:text-navy transition"><i data-icon="fb" data-class="w-5 h-5"></i></a></li>
+          <li><a data-noop href="#" aria-label="Instagram" class="grid place-items-center w-10 h-10 rounded-full bg-white/10 hover:bg-pink-600 hover:text-navy transition"><i data-icon="ig" data-class="w-5 h-5"></i></a></li>
+          <li><a data-noop href="#" aria-label="YouTube" class="grid place-items-center w-10 h-10 rounded-full bg-white/10 hover:bg-red-600 hover:text-navy transition"><i data-icon="yt" data-class="w-5 h-5"></i></a></li>
+          <li><a data-wa data-msg="Hola, deseo información sobre el proceso de inscripción" href="#contacto" aria-label="WhatsApp" class="grid place-items-center w-10 h-10 rounded-full bg-white/10 hover:bg-green-500 hover:text-navy transition"><i data-icon="wa" data-class="w-5 h-5"></i></a></li>
+        </ul>
+      </div>
+
+      <nav class="lg:col-span-2" aria-label="Enlaces rápidos">
+        <h3 class="font-semibold text-white">Enlaces rápidos</h3>
+        <ul class="mt-4 space-y-2.5" role="list">
+          <li><a class="hover:text-gold transition" href="#nosotros">Nosotros</a></li>
+          <li><a class="hover:text-gold transition" href="#oferta">Oferta Académica</a></li>
+          <li><a class="hover:text-gold transition" href="#instalaciones">Instalaciones</a></li>
+          <li><a class="hover:text-gold transition" href="#admisiones">Admisiones</a></li>
+          <li><a class="hover:text-gold transition" href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="lg:col-span-3">
+        <h3 class="font-semibold text-white">Horario de atención</h3>
+        <ul class="mt-4 space-y-2.5" role="list">
+          <li>Lunes a viernes, 7:00 a. m. – 4:00 p. m.</li>
+        
+        </ul>
+      </div>
+
+      <div class="lg:col-span-3">
+        <h3 class="font-semibold text-white">Contacto</h3>
+        <address class="mt-4 not-italic space-y-3 text-slate-300">
+          <p class="flex gap-3"><i data-icon="pin" data-class="w-5 h-5 text-gold shrink-0 mt-0.5"></i> Av. Interindustrial Soco, Centro Comercial Ónix, La Victoria, estado Aragua.</p>
+          <p class="flex gap-3"><i data-icon="phone" data-class="w-5 h-5 text-gold shrink-0 mt-0.5"></i> <span>(0412) 461-8966</span></p>
+          <p class="flex gap-3"><i data-icon="wa" data-class="w-5 h-5 text-wa shrink-0 mt-0.5"></i> <span data-wa-display>+58 412-461-8966</span></p>
+          <p class="flex gap-3"><i data-icon="mail" data-class="w-5 h-5 text-gold shrink-0 mt-0.5"></i> <span class="break-all">sa@institutosantiagomariño.edu.ve</span></p>
+        </address>
+      </div>
+    </div>
+
+    <div class="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row justify-between gap-3 text-sm text-slate-400">
+      <p>&copy; <span id="year">2026</span> Instituto Santiago Mariño . Todos los derechos reservados.</p>
+      <p><a data-noop href="#" class="hover:text-gold transition">Política de privacidad</a></p>
+    </div>
+  </div>
+</footer>
+
+<!-- Botón flotante de WhatsApp -->
+<div id="wa-float">
+  <span class="wa-label" aria-hidden="true">¿Tienes preguntas? Escríbenos</span>
+  <a data-wa data-msg="Hola, deseo información sobre el proceso de inscripción" href="#contacto" class="wa-btn" aria-label="Escribir al liceo por WhatsApp"><i data-icon="wa" data-class="w-8 h-8"></i></a>
+</div>
+
+<!-- Avisos -->
+<div id="toasts" class="fixed right-4 left-4 sm:left-auto sm:w-[26rem] z-[60] flex flex-col gap-3 pointer-events-none" style="top: calc(env(safe-area-inset-top, 0px) + 4.75rem);" aria-live="polite"></div>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
