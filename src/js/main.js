@@ -110,13 +110,13 @@
   ];
 
   const facilities = [
-    { t: 'Laboratorios de ciencias', ic: 'flask', d: 'Química, Biología y Física con material para prácticas guiadas por docentes especialistas.', img: '/src/assets/img/fac_laboratorio.jpg', wide: true },
-    { t: 'Sala de computación', ic: 'monitor', d: 'Equipos conectados para programación, ofimática e investigación.', img: '/src/assets/img/fac_computacion.jpg' },
-    { t: 'Áreas deportivas', ic: 'ball', d: 'Cancha techada y áreas abiertas para clases, entrenamientos y torneos.', img: '/src/assets/img/fac_deportivas.jpg' },
-    { t: 'Biblioteca', ic: 'book', d: 'Colección de consulta, salas de estudio silenciosas y apoyo en tareas de investigación.', img: '/src/assets/img/fac_biblioteca.jpg', wide: true },
-    { t: 'Aulas climatizadas', ic: 'board', d: 'Salones cómodos, con buena iluminación y grupos de tamaño manejable.', img: '/src/assets/img/fac_aulas.jpg' },
-    { t: 'Salón de usos múltiples', ic: 'users', d: 'Actos cívicos, reuniones de representantes y presentaciones estudiantiles.', img: '/src/assets/img/fac_salon.jpg' },
-    { t: 'Espacio de arte y cultura', ic: 'palette', d: 'Taller para música, teatro, danza y artes plásticas.', img: 'https://images.unsplash.com/photo-1580893246395-52aead8960dc?w=800&q=80' }
+    { t: 'Laboratorios de ciencias', ic: 'flask', d: 'Química, Biología y Física con material para prácticas guiadas por docentes especialistas.', img: 'assets/img/fac_laboratorio.jpg', wide: true },
+    { t: 'Sala de computación', ic: 'monitor', d: 'Equipos conectados para programación, ofimática e investigación.', img: 'assets/img/fac_computacion.jpg' },
+    { t: 'Áreas deportivas', ic: 'ball', d: 'Cancha techada y áreas abiertas para clases, entrenamientos y torneos.', img: 'assets/img/fac_deportivas.jpg' },
+    { t: 'Biblioteca', ic: 'book', d: 'Colección de consulta, salas de estudio silenciosas y apoyo en tareas de investigación.', img: 'assets/img/fac_biblioteca.jpg', wide: true },
+    { t: 'Aulas climatizadas', ic: 'board', d: 'Salones cómodos, con buena iluminación y grupos de tamaño manejable.', img: 'assets/img/fac_aulas.jpg' },
+    { t: 'Salón de usos múltiples', ic: 'users', d: 'Actos cívicos, reuniones de representantes y presentaciones estudiantiles.', img: 'assets/img/fac_salon.jpg' },
+    { t: 'Espacio de arte y cultura', ic: 'palette', d: 'Taller para música, teatro, danza y artes plásticas.', img: 'assets/img/fac_arte_cultura.jpg' }
   ];
   const activities = ['Fútbol sala', 'Baloncesto', 'Voleibol', 'Ajedrez', 'Coro', 'Teatro', 'Danza', 'Robótica', 'Periodismo escolar', 'Debate', 'Brigada ecológica', 'Servicio comunitario'];
 
